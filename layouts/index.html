@@ -365,6 +365,9 @@
   }
 
   .service-tags { display: flex; flex-wrap: wrap; gap: 5px; }
+  .packages-grid { margin-bottom: 16px; }
+  .service-price { font-family: var(--font-mono); font-size: 22px; font-weight: 700; color: var(--accent); margin-bottom: 6px; }
+  .service-price span { font-size: 12px; font-weight: 400; color: var(--text-muted); }
 
   .availability-banner {
     display: flex;
@@ -707,6 +710,44 @@
   <div class="availability-banner">
     <span class="dot"></span>
     <span><strong>Currently available</strong> for contract engagements - remote, part-time or full-time. Reach me at <a href="mailto:hi@jamilshaikh.in" style="color:var(--green)">hi@jamilshaikh.in</a> or <a href="https://calendly.com/shaikh7jamil/30min" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:underline">schedule a 30-min discovery call</a>.</span>
+  </div>
+  <div class="services-grid packages-grid">
+
+    <div class="service-card fade-in">
+      <div class="service-price">$2,500 <span>fixed · 5 working days</span></div>
+      <div class="service-name">Kubernetes Reliability Audit</div>
+      <p class="service-desc">
+        Read-only review of your clusters, GitOps setup, backups and DR, alerting, upgrade path and cloud cost. You get a written report, a prioritised fix list and a walkthrough call. Start here if you are not sure what is wrong yet.
+      </p>
+      <a href="mailto:hi@jamilshaikh.in?subject=Kubernetes%20Reliability%20Audit" class="btn btn-primary">Book an audit</a>
+    </div>
+
+    <div class="service-card fade-in">
+      <div class="service-price">$4,000 <span>2-week sprint</span></div>
+      <div class="service-name">Fix Sprint</div>
+      <p class="service-desc">
+        I implement the top items from the audit (or a backlog you already have): EKS/GKE upgrades out of extended support, GitOps migrations, alerting cleanup, backup and restore drills. Delivered as pull requests your team reviews.
+      </p>
+      <a href="mailto:hi@jamilshaikh.in?subject=Fix%20Sprint" class="btn">Ask about a sprint</a>
+    </div>
+
+    <div class="service-card fade-in">
+      <div class="service-price">$3,500 <span>per month · ~40 hours</span></div>
+      <div class="service-name">Fractional SRE</div>
+      <p class="service-desc">
+        Ongoing ownership without a full-time hire: upgrades, infrastructure as code, observability, incident reviews and postmortems. Remote from India (IST), overlapping EU and US mornings.
+      </p>
+      <a href="mailto:hi@jamilshaikh.in?subject=Fractional%20SRE" class="btn">Start a retainer</a>
+    </div>
+
+    <div class="service-card fade-in">
+      <div class="service-price">Proof <span>public, running today</span></div>
+      <div class="service-name">See the work first</div>
+      <p class="service-desc">
+        My <a href="https://github.com/jamilshaikh07/talos-proxmox-gitops" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:underline">Talos + ArgoCD platform</a> runs 27 apps and live products, with an AI SRE agent and written postmortems. Not sure which package fits? <a href="https://calendly.com/shaikh7jamil/30min" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:underline">Book a free 30-min call</a>.
+      </p>
+    </div>
+
   </div>
   <div class="services-grid">
 
